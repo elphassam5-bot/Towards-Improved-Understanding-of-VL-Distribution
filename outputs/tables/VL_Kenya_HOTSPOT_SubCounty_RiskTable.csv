@@ -1,0 +1,301 @@
+"Sub_County","County","Mean_Composite","Mean_GBM","Mean_KDE","Risk_Category","Total_Pop","Mean_MPI"
+"Sigor","West Pokot",0.4827,0.0154,0.7309,"Very High Risk",1209.5211,0.1106
+"Mandera East","Mandera",0.4494,0.9661,0.045,"Very High Risk",1706.0695,0.4612
+"unknown 2","Turkana",0.4365,0.8467,0.0737,"Very High Risk",1013.1854,0.4967
+"unknown 1","Mandera",0.4233,0.9817,0.0235,"Very High Risk",193.4773,0.4609
+"Mandera South","Mandera",0.4185,0.9495,0.0489,"Very High Risk",2222.1758,0.4609
+"Mandera North","Mandera",0.4178,0.9857,0.0051,"Very High Risk",1763.0577,0.4612
+"Banissa","Mandera",0.4165,0.9879,0.003,"Very High Risk",1523.5902,0.4612
+"Lafey","Mandera",0.4101,0.9621,0.0128,"Very High Risk",881.8489,0.4612
+"Mandera West","Mandera",0.4029,0.9543,0.0037,"Very High Risk",1039.6658,0.461
+"Turkana East","Turkana",0.4,0.7811,0.0332,"Very High Risk",495.1821,0.4959
+"Turkana North","Turkana",0.3664,0.7207,0.0122,"Very High Risk",1184.7123,0.4968
+"unknown 3","West Pokot",0.3613,9e-04,0.4067,"Very High Risk",115.5586,0.1082
+"Kapenguria","West Pokot",0.3355,0.0023,0.3936,"High Risk",1779.0679,0.1082
+"Wajir East","Wajir",0.327,0.6546,0.0176,"High Risk",1149.6561,0.3547
+"Kacheliba","West Pokot",0.318,0.0064,0.2474,"High Risk",1145.4054,0.1098
+"Pokot South","West Pokot",0.3176,9e-04,0.2971,"High Risk",2496.989,0.1082
+"Turkana South","Turkana",0.316,0.5225,0.1236,"High Risk",1560.043,0.4963
+"Loima","Turkana",0.3133,0.5291,0.0743,"High Risk",1249.1255,0.4964
+"Wajir West","Wajir",0.3075,0.6092,0.0357,"High Risk",843.3542,0.3546
+"Wajir South","Wajir",0.3001,0.6263,0.0025,"High Risk",3288.9695,0.3546
+"Turkana West","Turkana",0.2976,0.5116,0.0375,"High Risk",2397.3945,0.4968
+"Turkana Central","Turkana",0.2897,0.4842,0.0493,"High Risk",1862.8904,0.4964
+"Eldas","Wajir",0.2819,0.4687,0.099,"High Risk",1350.9792,0.3546
+"Lagdera","Garissa",0.2591,0.6391,0.0024,"High Risk",1639.4001,0.3779
+"Wajir North","Wajir",0.2499,0.4644,0.0299,"High Risk",1205.6379,0.3548
+"Isiolo South","Isiolo",0.2498,0.5256,0.0176,"High Risk",1771.3511,0.3463
+"Garissa Township","Garissa",0.227,0.5528,0.0074,"High Risk",2127.6157,0.3776
+"Tiaty","Baringo",0.2161,0.4025,0.0948,"High Risk",1520.8372,0.2165
+"Moyale","Marsabit",0.1964,0.4418,0.0111,"Moderate Risk",1534.8698,0.3955
+"Daadab","Garissa",0.1906,0.4474,4e-04,"Moderate Risk",2755.0566,0.378
+"Galole","Tana River",0.1888,0.4709,3e-04,"Moderate Risk",1847.4363,0.2909
+"Ijara","Garissa",0.1863,0.4657,0,"Moderate Risk",1401.4805,0.3772
+"Tarbaj","Wajir",0.1844,0.3099,0.0291,"Moderate Risk",586.5012,0.3548
+"Isiolo North","Isiolo",0.1804,0.3484,0.0213,"Moderate Risk",2035.5078,0.3464
+"Laisamis","Marsabit",0.1673,0.3756,0.0064,"Moderate Risk",1200.3237,0.3957
+"Bura","Tana River",0.1656,0.4089,0.0051,"Moderate Risk",3835.2603,0.291
+"Saku","Marsabit",0.1574,0.342,0.012,"Moderate Risk",1007.4767,0.3956
+"North Horr","Marsabit",0.1399,0.3099,0.0034,"Moderate Risk",1591.8932,0.3956
+"Fafi","Garissa",0.1141,0.2783,4e-04,"Moderate Risk",1690.4266,0.3779
+"Jomvu","Mombasa",0.1126,0.2814,0,"Moderate Risk",1648.2626,0.1105
+"Changamwe","Mombasa",0.1097,0.274,0,"Moderate Risk",1293.3821,0.109
+"Balambala","Garissa",0.1093,0.2645,0.0033,"Moderate Risk",426.0943,0.3777
+"Garsen","Tana River",0.1074,0.2655,0,"Moderate Risk",1122.8599,0.2904
+"Baringo South","Baringo",0.0925,0.1816,0.009,"Moderate Risk",1037.6016,0.2154
+"Kilifi South","Kilifi",0.0892,0.2202,0,"Moderate Risk",2437.7693,0.1083
+"Likoni","Mombasa",0.0887,0.2215,0,"Moderate Risk",2693.8193,0.1139
+"Kilifi North","Kilifi",0.0883,0.2287,0,"Moderate Risk",3265.9858,0.1082
+"Baringo North","Baringo",0.0801,0.1379,0.0232,"Moderate Risk",946.347,0.2154
+"Marakwet East","Elgeyo-Marakwet",0.0685,0.0069,0.144,"Moderate Risk",994.0024,0.1089
+"Rabai","Kilifi",0.061,0.1525,0,"Low Risk",1334.6187,0.1088
+"Kisauni","Mombasa",0.0555,0.1387,0,"Low Risk",1863.0225,0.1082
+"Baringo Central","Baringo",0.0545,0.0871,0.0069,"Low Risk",873.8582,0.2146
+"Samburu North","Samburu",0.0526,0.1273,7e-04,"Low Risk",974.238,0.4174
+"Mwingi North","Kitui",0.0479,0.008,0.0689,"Low Risk",1654.0382,0.1086
+"Kaloleni","Kilifi",0.0468,0.1169,0,"Low Risk",1849.5378,0.1091
+"Magarini","Kilifi",0.0452,0.113,0,"Low Risk",2011.4408,0.1088
+"Kinango","Kwale",0.0432,0.1079,0,"Low Risk",3465.0825,0.21
+"unknown 5","Meru",0.0391,0.0828,0.0145,"Low Risk",150.2342,0.1082
+"Malindi","Kilifi",0.038,0.095,0,"Low Risk",2477.021,0.1082
+"Kwanza","Trans Nzoia",0.0354,0.001,0.0778,"Low Risk",1334.7872,0.1082
+"Mwingi Central","Kitui",0.0351,0.0095,0.0334,"Low Risk",1634.5118,0.1085
+"Mogotio","Baringo",0.0347,0.0413,0.0038,"Low Risk",637.2166,0.2152
+"Samburu East","Samburu",0.0323,0.074,0.0024,"Low Risk",795.3633,0.417
+"Mbita","Homa Bay",0.03,0.0749,0,"Low Risk",1181.8596,0.1082
+"Kitui East","Kitui",0.03,0.0232,0.0107,"Low Risk",1351.4718,0.1084
+"Lamu West","Lamu",0.0295,0.0741,0,"Low Risk",1505.9581,0.1094
+"Rarieda","Siaya",0.0291,0.0728,0,"Low Risk",1553.9879,0.1082
+"Taveta","Taita Taveta",0.0286,0.0663,0,"Low Risk",985.9926,0.1082
+"805","Baringo",0.0281,0.0269,0.0017,"Low Risk",278.4865,0.2132
+"Eldama Ravine","Baringo",0.0278,0.0272,8e-04,"Low Risk",1175.9052,0.214
+"Mwingi West","Kitui",0.0277,0.0136,0.0129,"Low Risk",959.683,0.1082
+"Kitui Central","Kitui",0.0273,0.0181,0.0074,"Low Risk",1071.9456,0.1083
+"Ganze","Kilifi",0.0267,0.0667,0,"Low Risk",1649.1483,0.1086
+"Lamu East","Lamu",0.0264,0.0659,0,"Low Risk",105.6989,0.1094
+"Tharaka","Tharaka-Nithi",0.0263,0.0197,0.037,"Low Risk",901.4879,0.1082
+"Matuga","Kwale",0.0258,0.065,0,"Low Risk",1923.333,0.2103
+"Voi","Taita Taveta",0.0258,0.0645,0,"Low Risk",1142.4979,0.1085
+"Igembe South","Meru",0.0257,0.0534,0.0202,"Low Risk",1472.1089,0.1089
+"Lungalunga","Kwale",0.0244,0.0589,0,"Low Risk",2092.7783,0.2105
+"Kitui Rural","Kitui",0.0233,0.0134,0.0022,"Low Risk",1451.041,0.1082
+"Msambweni","Kwale",0.0229,0.057,0,"Low Risk",1797.6835,0.2105
+"Bondo","Siaya",0.0229,0.0573,0,"Low Risk",2042.634,0.1082
+"Kitui West","Kitui",0.0226,0.0066,0.0069,"Low Risk",1074.8275,0.1082
+"Igembe Central","Meru",0.0221,0.0484,0.0082,"Low Risk",2164.3599,0.1097
+"Kitui South","Kitui",0.0217,0.0111,7e-04,"Low Risk",1733.8932,0.1086
+"Kisumu Central","Kisumu",0.0203,0.0507,0,"Low Risk",1946.8826,0.1082
+"Seme","Kisumu",0.0197,0.0492,0,"Low Risk",1314.8033,0.1082
+"Igembe South","Tharaka-Nithi",0.0197,0.0094,0.0288,"Low Risk",218.9232,0.1082
+"unknown 4","Trans Nzoia",0.0197,0.0015,0.0464,"Low Risk",479.9047,0.1082
+"unknown 6","Homa Bay",0.0183,0.0458,0,"Low Risk",152.8284,0.1082
+"Marakwet West","Elgeyo-Marakwet",0.0176,0.0031,0.0376,"Low Risk",957.472,0.1085
+"Tigania East","Meru",0.0175,0.0302,0.0141,"Low Risk",1805.8695,0.11
+"Chuka/Igambang'Ombe","Tharaka-Nithi",0.017,0.0244,0.0049,"Low Risk",1049.0273,0.1082
+"Endebess","Trans Nzoia",0.0164,0.0027,0.0264,"Low Risk",1169.0309,0.1082
+"Suba","Homa Bay",0.0156,0.0391,0,"Low Risk",1224.1746,0.1082
+"Nyando","Kisumu",0.0156,0.0389,0,"Low Risk",1645.7273,0.1082
+"Cherangany","Trans Nzoia",0.0148,0.001,0.036,"Low Risk",2192.4861,0.1083
+"Nyatike","Migori",0.0131,0.0328,0,"Low Risk",1753.9232,0.1082
+"Kisumu East","Kisumu",0.0126,0.0315,0,"Low Risk",2207.5981,0.1082
+"Kajiado West","Kajiado",0.0125,0.0099,0.0175,"Low Risk",2430.9119,0.1082
+"Budalangi","Busia",0.0122,0.0304,0,"Low Risk",942.1588,0.1083
+"Central Imenti","Meru",0.0112,0.0179,0.008,"Low Risk",1319.5442,0.1083
+"Keiyo North","Elgeyo-Marakwet",0.0109,0.0074,0.0151,"Low Risk",997.7391,0.109
+"Maara","Tharaka-Nithi",0.0099,0.0084,0.0037,"Low Risk",901.3525,0.1082
+"Karachuonyo","Homa Bay",0.0098,0.0245,0,"Low Risk",1457.8146,0.1082
+"Mbeere North","Embu",0.0088,0.0166,0.0056,"Low Risk",1090.3566,0.1082
+"Tigania West","Meru",0.0088,0.009,0.013,"Low Risk",1240.7836,0.1083
+"Kibwezi East","Makueni",0.0085,0.0213,0,"Low Risk",1395.9517,0.1083
+"Kisumu West","Kisumu",0.0084,0.0211,0,"Low Risk",1870.4448,0.1082
+"Mbeere South","Embu",0.0078,0.018,0.0018,"Low Risk",1672.7439,0.1082
+"North Imenti","Meru",0.0076,0.0108,0.0082,"Low Risk",1623.1566,0.1082
+"Kibwezi West","Makueni",0.0075,0.0186,1e-04,"Low Risk",1844.8322,0.1082
+"Igembe North","Meru",0.0074,0.0148,0.0029,"Low Risk",1587.2775,0.1103
+"Mwatate","Taita Taveta",0.0068,0.017,0,"Low Risk",855.9869,0.1083
+"Samburu West","Samburu",0.0067,0.0108,0.0044,"Low Risk",1675.0947,0.4166
+"Starehe","Nairobi",0.0065,0.0148,0.0015,"Low Risk",2064.4324,0.1082
+"Kajiado North","Kajiado",0.0063,0.0029,0.0036,"Low Risk",3479.9282,0.1082
+"Kajiado South","Kajiado",0.0063,0.0065,1e-04,"Low Risk",2059.3408,0.1082
+"Makadara","Nairobi",0.0062,0.0143,0.0012,"Low Risk",2080.5903,0.1083
+"Mathare","Nairobi",0.0061,0.0141,0.0012,"Low Risk",993.2042,0.1083
+"Kajiado East","Kajiado",0.006,0.0043,0.001,"Low Risk",3849.2664,0.1082
+"Buuri","Meru",0.0059,0.0053,0.0062,"Low Risk",1629.4929,0.1088
+"Kamukunji","Nairobi",0.0059,0.0136,0.0012,"Low Risk",2525.1094,0.1083
+"Embakasi Central","Nairobi",0.0057,0.0134,8e-04,"Low Risk",2296.0005,0.1082
+"Embakasi South","Nairobi",0.0056,0.0129,0.0012,"Low Risk",2257.8687,0.1082
+"Kibra","Nairobi",0.0054,0.0116,0.002,"Low Risk",1530.1941,0.1082
+"Kajiado Central","Kajiado",0.0053,0.002,0.0018,"Low Risk",1799.7943,0.1082
+"Embakasi West","Nairobi",0.0053,0.0124,0.001,"Low Risk",2718.0103,0.1082
+"Homa Bay Town","Homa Bay",0.0052,0.013,0,"Low Risk",1220.4171,0.1082
+"Muhoroni","Kisumu",0.0052,0.013,0,"Low Risk",1424.0255,0.1083
+"South Imenti","Meru",0.0051,0.0072,0.0038,"Low Risk",1993.6534,0.1082
+"Ruaraka","Nairobi",0.0051,0.0118,0.001,"Low Risk",1158.1025,0.1082
+"Rangwe","Homa Bay",0.005,0.0125,0,"Low Risk",1063.4744,0.1082
+"Dagoretti North","Nairobi",0.005,0.0106,0.002,"Low Risk",1592.6295,0.1082
+"Embakasi North","Nairobi",0.0049,0.0113,9e-04,"Low Risk",1056.1735,0.1082
+"Keiyo South","Elgeyo-Marakwet",0.0047,0.0018,0.0046,"Low Risk",1107.7596,0.1092
+"Funyula","Busia",0.0045,0.011,0,"Low Risk",1003.8052,0.1082
+"Kiminini","Trans Nzoia",0.0045,8e-04,0.0097,"Low Risk",2488.7812,0.1083
+"Saboti","Trans Nzoia",0.0043,0.001,0.0089,"Low Risk",2250.9021,0.1082
+"Embakasi East","Nairobi",0.0041,0.0094,8e-04,"Low Risk",7109.1128,0.1082
+"Wundanyi","Taita Taveta",0.0041,0.0102,0,"Low Risk",459.5413,0.1082
+"Moiben","Uasin Gishu",0.0041,8e-04,0.0095,"Low Risk",1915.5503,0.1082
+"Manyatta","Embu",0.0038,0.0086,6e-04,"Low Risk",2181.6978,0.1082
+"Masinga","Machakos",0.0034,0.0059,0.0022,"Low Risk",1416.6765,0.1083
+"Runyenjes","Embu",0.0032,0.0074,6e-04,"Low Risk",1195.6002,0.1082
+"Suna West","Migori",0.0031,0.0077,0,"Low Risk",1550.7863,0.1083
+"Soy","Uasin Gishu",0.0031,0.0012,0.0064,"Low Risk",2107.3394,0.1082
+"Gichugu","Kirinyaga",0.003,0.007,2e-04,"Low Risk",2508.167,0.1083
+"Langata","Nairobi",0.003,0.0048,0.0021,"Low Risk",2779.6221,0.1082
+"Alego Usonga","Siaya",0.003,0.0075,0,"Low Risk",2313.9399,0.1082
+"Ndhiwa","Homa Bay",0.0028,0.007,0,"Low Risk",2200.136,0.1082
+"Kikuyu","Kiambu",0.0025,0.0023,0.0042,"Low Risk",2310.968,0.1082
+"Westlands","Nairobi",0.0025,0.0045,0.0018,"Low Risk",2393.1748,0.1082
+"Juja","Kiambu",0.0024,0.0058,1e-04,"Low Risk",4598.96,0.1082
+"Ruiru","Kiambu",0.0024,0.0057,3e-04,"Low Risk",5147.2422,0.1082
+"Nyakach","Kisumu",0.0024,0.0059,0,"Low Risk",1401.0527,0.1082
+"Dagoretti South","Nairobi",0.0024,0.0031,0.0028,"Low Risk",3811.4004,0.1082
+"Kasipul","Homa Bay",0.0023,0.0058,0,"Low Risk",1227.0419,0.1082
+"Kasarani","Nairobi",0.0023,0.0054,4e-04,"Low Risk",8794.9717,0.1082
+"Roysambu","Nairobi",0.0023,0.005,8e-04,"Low Risk",4618.5444,0.1082
+"Limuru","Kiambu",0.0022,0.0028,0.003,"Low Risk",1562.2549,0.1082
+"Thika Town","Kiambu",0.0021,0.0051,0,"Low Risk",3347.1233,0.1082
+"Mwea","Kirinyaga",0.0021,0.0053,0,"Low Risk",2570.1255,0.1082
+"Mavoko","Machakos",0.0021,0.0046,5e-04,"Low Risk",4900.0596,0.1082
+"Suna East","Migori",0.002,0.0051,0,"Low Risk",1245.1711,0.1082
+"Uriri","Migori",0.002,0.0049,0,"Low Risk",1391.1349,0.1083
+"Kabete","Kiambu",0.0019,0.002,0.0027,"Low Risk",1795.6663,0.1082
+"Laikipia North","Laikipia",0.0019,0.0032,0.0016,"Low Risk",1131.1935,0.1093
+"Kaiti","Makueni",0.0018,0.0041,4e-04,"Low Risk",1158.8958,0.1082
+"Narok East","Narok",0.0018,8e-04,0.0046,"Low Risk",1068.3114,0.1082
+"Ugenya","Siaya",0.0018,0.0044,0,"Low Risk",1305.7572,0.1082
+"Chepalungu","Bomet",0.0017,0.0024,0.0015,"Low Risk",2220.0635,0.1083
+"Teso South","Busia",0.0017,0.0038,5e-04,"Low Risk",1474.886,0.1082
+"Naivasha","Nakuru",0.0017,0.0032,0.0012,"Low Risk",3724.9431,0.1082
+"Nakuru Town East","Nakuru",0.0017,0.0042,1e-04,"Low Risk",2295.2341,0.1082
+"Likuyani","Bungoma",0.0016,9e-04,0.0029,"Low Risk",1566.2911,0.1083
+"Kiambaa","Kiambu",0.0016,0.0022,0.0017,"Low Risk",2321.7561,0.1082
+"Yatta","Machakos",0.0016,0.003,8e-04,"Low Risk",1674.434,0.1082
+"Awendo","Migori",0.0016,0.0039,0,"Low Risk",1090.8668,0.1083
+"Kuria West","Migori",0.0015,0.0039,0,"Low Risk",1897.5746,0.1082
+"Maragwa","Murang'a",0.0015,0.0037,0,"Low Risk",2018.8689,0.1082
+"Gem","Siaya",0.0015,0.0037,0,"Low Risk",1741.2422,0.1082
+"Ainabkoi","Uasin Gishu",0.0015,7e-04,0.0026,"Low Risk",1424.2532,0.1085
+"Teso North","Busia",0.0014,0.0026,9e-04,"Low Risk",1321.3441,0.1082
+"Kangundo","Machakos",0.0014,0.0036,0,"Low Risk",842.049,0.1082
+"unknown 7","Machakos",0.0014,0.0027,6e-04,"Low Risk",24.4192,0.1083
+"Narok South","Narok",0.0014,7e-04,0.005,"Low Risk",2584.8247,0.1082
+"Laikipia West","Laikipia",0.0013,0.0017,0.0019,"Low Risk",2652.7607,0.1087
+"Njoro","Nakuru",0.0013,0.0033,1e-04,"Low Risk",2557.1318,0.1083
+"Rongai","Nakuru",0.0013,0.0018,0.0011,"Low Risk",1786.8967,0.1096
+"Matayos","Busia",0.0012,0.0027,1e-04,"Low Risk",1675.2343,0.1082
+"Kabondo Kasipul","Homa Bay",0.0012,0.003,0,"Low Risk",1104.4967,0.1082
+"Kiambu","Kiambu",0.0012,0.0021,0.001,"Low Risk",1586.5703,0.1082
+"Lari","Kiambu",0.0012,0.0018,0.001,"Low Risk",1263.5331,0.1083
+"Matungulu","Machakos",0.0012,0.0031,0,"Low Risk",1670.7178,0.1082
+"Mbooni","Makueni",0.0012,0.0026,3e-04,"Low Risk",1947.9806,0.1082
+"Rongo","Migori",0.0012,0.0029,0,"Low Risk",1305.4816,0.1082
+"Nakuru Town West","Nakuru",0.0012,0.0029,1e-04,"Low Risk",2126.0164,0.1082
+"Emurua Dikirr","Narok",0.0012,0.0018,9e-04,"Low Risk",1159.2218,0.1082
+"Bomet East","Bomet",0.0011,0.0014,0.001,"Low Risk",1601.0157,0.1083
+"Nambale","Busia",0.0011,0.0023,3e-04,"Low Risk",1121.3113,0.1082
+"Githunguri","Kiambu",0.0011,0.0018,9e-04,"Low Risk",1543.97,0.1082
+"Ndia","Kirinyaga",0.0011,0.0027,0,"Low Risk",1110.9961,0.1082
+"Kathiani","Machakos",0.0011,0.0027,1e-04,"Low Risk",997.2188,0.1082
+"Kuria East","Migori",0.0011,0.0028,0,"Low Risk",1299.3112,0.1082
+"Gilgil","Nakuru",0.0011,0.0028,0,"Low Risk",2363.252,0.1082
+"Mathira","Nyeri",0.0011,0.0027,0,"Low Risk",1423.7794,0.1082
+"Mt. Elgon","Bungoma",0.001,0.0017,0.0012,"Low Risk",2079.0576,0.1082
+"Butula","Busia",0.001,0.0022,1e-04,"Low Risk",1308.9918,0.1082
+"Gatundu South","Kiambu",0.001,0.0022,4e-04,"Low Risk",1003.7403,0.1082
+"Laikipia East","Laikipia",0.001,0.0024,0,"Low Risk",1577.1952,0.1082
+"Gatanga","Murang'a",0.001,0.0024,1e-04,"Low Risk",1632.808,0.1083
+"Mukurweini","Nyeri",0.001,0.0024,0,"Low Risk",797.1443,0.1082
+"Tetu","Nyeri",0.001,0.0026,0,"Low Risk",720.7921,0.1082
+"Kesses","Uasin Gishu",0.001,0.001,9e-04,"Low Risk",2104.769,0.1085
+"Bomet Central","Bomet",9e-04,9e-04,9e-04,"Low Risk",1229.5447,0.1082
+"Sotik","Bomet",9e-04,0.001,9e-04,"Low Risk",2090.4099,0.1082
+"Tongaren","Bungoma",9e-04,8e-04,0.0016,"Low Risk",2186.1616,0.1083
+"Kilome","Makueni",9e-04,0.0014,7e-04,"Low Risk",1203.4905,0.1082
+"Makueni","Makueni",9e-04,0.0019,2e-04,"Low Risk",1836.7555,0.1082
+"Kiharu","Murang'a",9e-04,0.0022,0,"Low Risk",1820.6478,0.1082
+"Subukia","Nakuru",9e-04,0.0012,0.0011,"Low Risk",851.1115,0.1089
+"Ugunja","Siaya",9e-04,0.0022,0,"Low Risk",1078.3665,0.1082
+"Kapseret","Uasin Gishu",9e-04,9e-04,0.0013,"Low Risk",1991.683,0.1082
+"Turbo","Uasin Gishu",9e-04,0.001,0.0013,"Low Risk",2732.6477,0.1082
+"Konoin","Bomet",8e-04,0.0012,2e-04,"Low Risk",1560.3691,0.1082
+"Bumula","Bungoma",8e-04,0.0015,4e-04,"Low Risk",2149.3657,0.1083
+"Matungu","Kakamega",8e-04,0.002,1e-04,"Low Risk",1660.1213,0.1082
+"Mumias West","Kakamega",8e-04,0.0021,0,"Low Risk",882.8807,0.1082
+"Navakholo","Kakamega",8e-04,0.0019,0,"Low Risk",1418.1084,0.1082
+"Gatundu North","Kiambu",8e-04,0.0019,2e-04,"Low Risk",1036.1488,0.1082
+"Machakos Town","Machakos",8e-04,0.0019,2e-04,"Low Risk",2041.1796,0.1082
+"Mwala","Machakos",8e-04,0.0017,3e-04,"Low Risk",1730.7855,0.1082
+"Kandara","Murang'a",8e-04,0.0021,0,"Low Risk",1607.0127,0.1082
+"Kieni","Nyeri",8e-04,0.002,0,"Low Risk",1954.8029,0.1082
+"Nyeri Town","Nyeri",8e-04,0.0019,0,"Low Risk",1320.8309,0.1082
+"Bonchari","Kisii",7e-04,0.0017,0,"Low Risk",1314.5409,0.1082
+"Mathioya","Murang'a",7e-04,0.0017,0,"Low Risk",816.3402,0.1082
+"Bahati","Nakuru",7e-04,0.0015,3e-04,"Low Risk",2368.9441,0.1082
+"Narok West","Narok",7e-04,0.001,3e-04,"Low Risk",2466.2458,0.1083
+"Othaya","Nyeri",7e-04,0.0018,0,"Low Risk",822.9595,0.1082
+"Kanduyi","Bungoma",6e-04,0.0012,1e-04,"Low Risk",2934.165,0.1082
+"Sirisia","Bungoma",6e-04,9e-04,6e-04,"Low Risk",1207.0382,0.1082
+"Webute West","Bungoma",6e-04,0.0014,1e-04,"Low Risk",1494.7645,0.1082
+"Butere","Kakamega",6e-04,0.0016,0,"Low Risk",1401.8834,0.1082
+"Mumias East","Kakamega",6e-04,0.0016,0,"Low Risk",1220.0571,0.1082
+"Kirinyaga Central","Kirinyaga",6e-04,0.0014,0,"Low Risk",2259.6406,0.1082
+"Kitutu Chache South","Kisii",6e-04,0.0014,0,"Low Risk",1114.9192,0.1082
+"Kigumo","Murang'a",6e-04,0.0016,0,"Low Risk",1251.3168,0.1082
+"Ol Jorok","Nyandarua",6e-04,0.0014,2e-04,"Low Risk",1139.5748,0.1082
+"Lugari","Bungoma",5e-04,8e-04,5e-04,"Low Risk",1127.4307,0.1082
+"Webuye East","Bungoma",5e-04,0.001,1e-04,"Low Risk",1171.6128,0.1082
+"Lugari","Kakamega",5e-04,0.0013,0,"Low Risk",593.5798,0.1083
+"Lurambi","Kakamega",5e-04,0.0013,0,"Low Risk",1809.3062,0.1082
+"Nyaribari Masaba","Kisii",5e-04,7e-04,5e-04,"Low Risk",1146.4952,0.1082
+"South Mugirango","Kisii",5e-04,0.0012,0,"Low Risk",1595.088,0.1082
+"Kangema","Murang'a",5e-04,0.0013,0,"Low Risk",718.8261,0.1082
+"Kuresoi North","Nakuru",5e-04,0.0012,1e-04,"Low Risk",1969.6459,0.1088
+"Molo","Nakuru",5e-04,0.0011,1e-04,"Low Risk",1569.6357,0.1084
+"Nandi Hills","Nandi",5e-04,0.0011,1e-04,"Low Risk",1211.6791,0.1082
+"Borabu","Nyamira",5e-04,7e-04,6e-04,"Low Risk",1045.7026,0.1083
+"Kinangop","Nyandarua",5e-04,0.0011,1e-04,"Low Risk",1892.8527,0.1082
+"Luanda","Vihiga",5e-04,0.0012,0,"Low Risk",1028.1475,0.1083
+"Kabuchai","Bungoma",4e-04,9e-04,2e-04,"Low Risk",1762.7808,0.1082
+"Kimilili","Bungoma",4e-04,7e-04,4e-04,"Low Risk",1553.6931,0.1082
+"Ikolomani","Kakamega",4e-04,0.001,0,"Low Risk",1039.0548,0.1082
+"Khwisero","Kakamega",4e-04,0.0011,0,"Low Risk",1020.1907,0.1083
+"Malava","Kakamega",4e-04,0.0011,0,"Low Risk",2249.2534,0.1082
+"Shinyalu","Kakamega",4e-04,0.001,0,"Low Risk",1569.0596,0.1083
+"Belgut","Kericho",4e-04,9e-04,0,"Low Risk",1363.5677,0.1082
+"Bureti","Kericho",4e-04,7e-04,3e-04,"Low Risk",1877.6697,0.1082
+"Kipkelion East","Kericho",4e-04,0.001,1e-04,"Low Risk",1431.3771,0.1084
+"Kipkelion West","Kericho",4e-04,9e-04,0,"Low Risk",1282.5712,0.1082
+"Sigowet/Soin","Kericho",4e-04,0.0011,0,"Low Risk",1233.5353,0.1082
+"Kuresoi South","Nakuru",4e-04,8e-04,0,"Low Risk",1633.3193,0.1082
+"Aldai","Nandi",4e-04,0.001,0,"Low Risk",1745.1744,0.1082
+"Chesumei","Nandi",4e-04,8e-04,1e-04,"Low Risk",1636.9332,0.1082
+"Emgwen","Nandi",4e-04,9e-04,1e-04,"Low Risk",1476.4615,0.1082
+"Mosop","Nandi",4e-04,8e-04,2e-04,"Low Risk",1654.2766,0.1082
+"Tinderet","Nandi",4e-04,0.001,0,"Low Risk",1093.7806,0.1082
+"Kilgoris","Narok",4e-04,6e-04,2e-04,"Low Risk",2929.9546,0.1082
+"Narok North","Narok",4e-04,5e-04,2e-04,"Low Risk",2799.5842,0.1082
+"Kitutu Masaba","Nyamira",4e-04,7e-04,3e-04,"Low Risk",1807.3931,0.1082
+"Ndaragwa","Nyandarua",4e-04,0.0011,0,"Low Risk",886.2383,0.1082
+"Ol Kalou","Nyandarua",4e-04,0.001,1e-04,"Low Risk",1213.9109,0.1082
+"Vihiga","Vihiga",4e-04,9e-04,0,"Low Risk",917.683,0.1082
+"Ainamoi","Kericho",3e-04,7e-04,0,"Low Risk",1648.6118,0.1083
+"Bobasi","Kisii",3e-04,7e-04,2e-04,"Low Risk",1832.5624,0.1082
+"Bomachoge Borabu","Kisii",3e-04,5e-04,1e-04,"Low Risk",1016.0905,0.1082
+"Bomachoge Chache","Kisii",3e-04,6e-04,1e-04,"Low Risk",908.9224,0.1082
+"Kitutu Chache North","Kisii",3e-04,8e-04,1e-04,"Low Risk",971.5062,0.1082
+"Nyaribari Chache","Kisii",3e-04,5e-04,2e-04,"Low Risk",1936.1544,0.1082
+"North Mugirango","Nyamira",3e-04,7e-04,1e-04,"Low Risk",1110.3976,0.1082
+"West Mugirango","Nyamira",3e-04,7e-04,2e-04,"Low Risk",1372.12,0.1082
+"Kipipiri","Nyandarua",3e-04,9e-04,0,"Low Risk",822.3533,0.1082
+"Emuhaya","Vihiga",3e-04,8e-04,0,"Low Risk",805.1487,0.1082
+"Hamisi","Vihiga",3e-04,7e-04,0,"Low Risk",1341.1937,0.1082
+"Sabatia","Vihiga",2e-04,6e-04,0,"Low Risk",1131.5724,0.1082
+"Mvita","Mombasa",NA,NA,0,NA,1362.6746,0.1083
+"Nyali","Mombasa",NA,NA,0,NA,3716.1748,0.1082

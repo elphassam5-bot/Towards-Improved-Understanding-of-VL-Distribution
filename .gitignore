@@ -1,0 +1,7 @@
+*.tif
+*.tif.aux
+*.aux
+*.RData
+.Rhistory
+.Rproj.user/
+Global_Mobility_Report.csv
